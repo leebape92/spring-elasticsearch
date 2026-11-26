@@ -1,0 +1,19 @@
+{
+  "number_of_shards": 1,
+  "number_of_replicas": 0,
+  "analysis": {
+    "tokenizer": {
+      "nori_mixed": {
+        "type": "nori_tokenizer",
+        "decompound_mode": "mixed"
+      }
+    },
+    "analyzer": {
+      "nori_analyzer": {
+        "type": "custom",
+        "tokenizer": "nori_mixed",
+        "filter": ["lowercase", "nori_readingform", "nori_part_of_speech"]
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+spring:
+  elasticsearch:
+    uris: http://localhost:9200
+    # username: elastic
+    # password: ${ES_PASSWORD}
+    connection-timeout: 3s
+    socket-timeout: 10s
