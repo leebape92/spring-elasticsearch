@@ -1,6 +1,8 @@
-package com.example.demo;
+package com.example.demo.elasticsearch.dto;
 
 import java.util.UUID;
+
+import com.example.demo.elasticsearch.document.ProductDocument;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

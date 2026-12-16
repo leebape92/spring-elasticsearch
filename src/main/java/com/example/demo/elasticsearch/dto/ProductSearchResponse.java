@@ -1,6 +1,10 @@
-package com.example.demo;
+package com.example.demo.elasticsearch.dto;
 
-public record ProductSearchResult(
+
+/**
+ * 검색결과 
+ */
+public record ProductSearchResponse(
         String id,
         String name,
         String category,

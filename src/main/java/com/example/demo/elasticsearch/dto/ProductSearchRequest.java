@@ -1,6 +1,10 @@
-package com.example.demo;
+package com.example.demo.elasticsearch.dto;
 
-public record ProductSearchCondition(
+
+/**
+ * 검색조건 
+ */
+public record ProductSearchRequest(
         String keyword,
         String category,
         String brand,
